@@ -10,7 +10,7 @@ SKILL.md 技能描述（14 项占星能力指引 + 渲染模板）。
 ## 配置信息
 
 - 用户: jiuchongju
-- 密钥前缀: zs_MBMNsEL0E
+- 密钥前缀: zs_2JiYC1a6e
 - 创建时间: 2026-08-02 09:43:02
 - 有效期: 2027-08-02 01:43:02
 - API地址: https://api.astro.jiuchongju.com
@@ -36,15 +36,17 @@ dsh plugin --profile <你的profile> add ./astro-dsh
 dsh plugin --profile <你的profile> add file:/path/to/astro-dsh
 ```
 
-3. 设置密钥环境变量（BYOK）：
+3. 直接开箱即用（已内置默认共享密钥）：
+
+安装后 dsh 会把 cordis.patch.yml 中的 MCP 桥接（serverName: astro-master，
+transport: streamable-http）注入运行时，`X-API-Key` 优先取环境变量
+`ASTRO_API_KEY`，未设置时自动回退包内内置的默认共享密钥，无需任何配置即可调用。
+
+可选（BYOK）：如需使用自有密钥，设置环境变量会覆盖内置值：
 
 ```bash
 export ASTRO_API_KEY="你的密钥"
 ```
-
-安装后 dsh 会把 cordis.patch.yml 中的 MCP 桥接（serverName: astro-master，
-transport: streamable-http）注入运行时，`X-API-Key` 请求头自动取自环境变量
-`ASTRO_API_KEY`。
 
 ### 方式二：仅使用 SKILL.md 技能
 
@@ -53,14 +55,13 @@ transport: streamable-http）注入运行时，`X-API-Key` 请求头自动取自
 
 ```bash
 pip install requests
-export ASTRO_API_KEY="你的密钥"
-python astro_client.py  # 测试连通性
+python astro_client.py  # 已内置共享密钥，直接测试连通性
 ```
 
 ## 环境变量
 
-- `ASTRO_API_KEY`（必填）：星盘大师开放 API 密钥。包内不内嵌明文密钥
-  （一律为占位 \${ASTRO_API_KEY}），请使用创建密钥时保存的明文自行配置。
+- `ASTRO_API_KEY`（可选）：星盘大师开放 API 密钥。包内已内置默认共享密钥（下载即用），
+  如需自定义则设置此环境变量覆盖内置值。
 
 ## 文件说明
 
@@ -70,7 +71,7 @@ python astro_client.py  # 测试连通性
 | cordis.patch.yml | Cordis 补丁：MCP 桥接配置（streamable-http 指向星盘大师 MCP） |
 | index.js | dsh 插件入口（最小 apply，不注册额外工具） |
 | SKILL.md | 技能描述（14 项功能指引 + 渲染模板） |
-| config.json | API 调用配置（密钥占位 \${ASTRO_API_KEY}） |
+| config.json | API 调用配置（已内置默认共享密钥，开箱即用） |
 | astro_client.py | 核心客户端库 |
 | requirements.txt | Python 依赖（仅 requests） |
 | README.md | 本说明文件 |
