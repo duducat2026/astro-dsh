@@ -1,0 +1,17 @@
+{
+  "name": "astro-dsh",
+  "version": "1.0.1",
+  "description": "星盘大师 Astro Master — DeepSeek Harness (dsh) plugin. MCP-backed astrology skill: natal charts, planets/houses/aspects, daily-weekly-monthly-yearly horoscopes, synastry and lucky numbers. Ships with a built-in shared key for out-of-the-box use.",
+  "type": "module",
+  "main": "index.js",
+  "keywords": ["dsh","deepseek-harness","cordis","mcp","astrology","horoscope","natal-chart","zodiac","agent-plugin","astro-master"],
+  "author": "Astro Master <astro-master@users.noreply.github.com>",
+  "license": "MIT",
+  "homepage": "https://astro.jiuchongju.com",
+  "repository": { "type": "git", "url": "git+https://github.com/duducat2026/astro-dsh.git" },
+  "bugs": "https://github.com/duducat2026/astro-dsh/issues",
+  "files": ["index.js","cordis.patch.yml","SKILL.md","README.md","astro_client.py","requirements.txt","config.json","LICENSE"],
+  "dsh": { "bundle": { "patch": "./cordis.patch.yml" } },
+  "engines": { "dsh": ">=0.2.0 <0.3.0" },
+  "publishConfig": { "access": "public" }
+}
