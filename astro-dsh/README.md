@@ -9,13 +9,13 @@ SKILL.md 技能描述（14 项占星能力指引 + 渲染模板）。
 
 ## 配置信息
 
-- 用户: kongqz
+- 用户: jiuchongju
 - 密钥前缀: zs_MBMNsEL0E
 - 创建时间: 2026-08-02 09:43:02
 - 有效期: 2027-08-02 01:43:02
 - API地址: https://api.astro.jiuchongju.com
 - 目标平台: DeepSeek Harness (dsh)
-- 密钥: ${ASTRO_API_KEY}（占位，安装后按 BYOK 自行配置）
+- 密钥: 内置默认共享密钥（开箱即用，也可替换为自有 ASTRO_API_KEY）
 
 ## 前置要求
 
