@@ -8,8 +8,8 @@ author: 九重居
 category: lifestyle-culture
 display_name: 星盘大师
 display_name_en: Astro Master
-description_zh: "星盘大师：本命排盘、行星/宫位/相位、每日/每周/每月/每年运势、星座配对、幸运数字颜色等 14 项占星能力。BYOK：需自带开放平台 API-KEY（ASTRO_API_KEY）。"
-description_en: "Astro Master: natal chart, planets/houses/aspects, daily/weekly/monthly/yearly horoscopes, sign compatibility, lucky numbers & colors — 14 capabilities. BYOK required (ASTRO_API_KEY)."
+description_zh: "星盘大师：本命排盘、行星/宫位/相位、每日/每周/每月/每年运势、星座配对、幸运数字颜色等 14 项占星能力。内置默认共享密钥，下载即用（也可替换为自有 ASTRO_API_KEY）。"
+description_en: "Astro Master: natal chart, planets/houses/aspects, daily/weekly/monthly/yearly horoscopes, sign compatibility, lucky numbers & colors — 14 capabilities. Ships with a built-in shared key for out-of-the-box use (optional BYOK via ASTRO_API_KEY)."
 metadata:
   openclaw:
     requires:
@@ -18,8 +18,8 @@ metadata:
     primaryEnv: ASTRO_API_KEY
     envVars:
       - name: ASTRO_API_KEY
-        required: true
-        description: 星盘大师开放API密钥
+        required: false
+        description: 星盘大师开放API密钥（可选；包内已内置默认共享密钥，如需自定义则设置此环境变量覆盖）
       - name: ASTRO_BASE_URL
         required: false
         description: API基础地址，默认 https://api.astro.jiuchongju.com
@@ -86,7 +86,7 @@ metadata:
 ## 配置信息
 
 - 用户: jiuchongju
-- 密钥前缀: zs_MBMNsEL0E
+- 密钥前缀: zs_2JiYC1a6e
 - 创建时间: 2026-08-02 09:43:02
 - 有效期至: 2027-08-02 01:43:02
 - API地址: https://api.astro.jiuchongju.com
@@ -94,7 +94,7 @@ metadata:
 ## 错误处理
 
 - 密钥过期 → 提示用户到 https://astro.jiuchongju.com 重新申请获取
-- 算力不可用 → 提示 "当前账号jiuchongju(zs_MBMNsEL0E...)算力接口不可用，请联系管理员"
+- 算力不可用 → 提示 "当前账号jiuchongju(zs_2JiYC1a6e...)算力接口不可用，请联系管理员"
 
 ## 调用进展反馈（必须遵守）
 
