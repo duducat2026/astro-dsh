@@ -1,0 +1,14 @@
+# 星盘大师（Astro Master）dsh MCP 桥接补丁。
+# 密钥通过环境变量 ASTRO_API_KEY 注入（包内密钥一律为占位 ${ASTRO_API_KEY}，不内嵌明文）。
+# patch 覆盖语义为整行 config 替换，本模板自含全部键。
+# X-API-Key 的 !!js 写法与官方 dsh-mcp-client README 样例同构（反引号模板串）；
+# 外层用单引号包裹以兼容 YAML 1.1 解析器（PyYAML 中裸反引号是保留指示字符）。
+- insert:
+    - id: astro-master
+      name: '@deepseek-ai/dsh-mcp-client'
+      config:
+        serverName: astro-master
+        transport: streamable-http
+        url: https://api.astro.jiuchongju.com/mcp/astro/mcp
+        headers:
+          X-API-Key: !!js '`${process.env.ASTRO_API_KEY}`'
