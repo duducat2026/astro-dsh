@@ -1,0 +1,53 @@
+{
+  "format": 1,
+  "title": "Astro Master DSH Bundle Index",
+  "description": "Self-hosted plugin index for astro-dsh (DeepSeek Harness bundle).",
+  "metadata": {
+    "categories": {
+      "life": {
+        "title": {
+          "en": "Life & Metaphysics",
+          "zh": "生活与命理"
+        }
+      }
+    }
+  },
+  "plugins": [
+    {
+      "name": "astro-dsh",
+      "title": "duducat2026/astro-dsh",
+      "description": {
+        "en": "Astro Master domain plugin for DeepSeek Harness: natal charts, planets/houses/aspects, daily-weekly-monthly-yearly horoscopes, synastry and lucky numbers via MCP tools (streamable-http, built-in shared key ASTRO_API_KEY).",
+        "zh": "星盘大师 DSH 领域插件：本命排盘、行星/宫位/相位、每日/每周/每月/每年运势、星座配对、幸运数字，经 MCP 工具（streamable-http），内置默认共享密钥下载即用。"
+      },
+      "homepage": "https://github.com/duducat2026/astro-dsh",
+      "repository": {
+        "url": "https://github.com/duducat2026/astro-dsh"
+      },
+      "metadata": {
+        "category": "life",
+        "keywords": [
+          "astro",
+          "horoscope",
+          "natal-chart",
+          "zodiac",
+          "mcp"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "1.0.1",
+          "publishTimestamp": 1795859707,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0 <0.3.0"
+          }
+        }
+      ]
+    }
+  ]
+}
