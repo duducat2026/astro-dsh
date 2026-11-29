@@ -1,6 +1,6 @@
 {
-  "name": "astro-dsh",
-  "version": "1.0.2",
+  "name": "dsh-astro",
+  "version": "1.0.3",
   "type": "module",
   "main": "index.js",
   "files": [
@@ -27,9 +27,9 @@
   "homepage": "https://astro.jiuchongju.com",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/duducat2026/astro-dsh.git"
+    "url": "git+https://github.com/duducat2026/dsh-astro.git"
   },
-  "bugs": "https://github.com/duducat2026/astro-dsh/issues",
+  "bugs": "https://github.com/duducat2026/dsh-astro/issues",
   "keywords": [
     "dsh",
     "deepseek-harness",

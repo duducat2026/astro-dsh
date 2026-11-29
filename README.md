@@ -27,13 +27,13 @@ SKILL.md 技能描述（14 项占星能力指引 + 渲染模板）。
 
 ### 方式一：作为 dsh 插件安装（MCP 桥接）
 
-1. 解压本包到本地目录（顶层目录为 `astro-dsh/`）
+1. 解压本包到本地目录（顶层目录为 `dsh-astro/`）
 2. 安装到指定 profile：
 
 ```bash
-dsh plugin --profile <你的profile> add ./astro-dsh
+dsh plugin --profile <你的profile> add ./dsh-astro
 # 或使用 file: 路径
-dsh plugin --profile <你的profile> add file:/path/to/astro-dsh
+dsh plugin --profile <你的profile> add file:/path/to/dsh-astro
 ```
 
 3. 直接开箱即用（已内置默认共享密钥）：

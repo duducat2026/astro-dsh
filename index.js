@@ -1,5 +1,5 @@
-export const name = 'astro-dsh'
+export const name = 'dsh-astro'
 
 export function apply(ctx) {
-  ctx.logger?.info?.('[astro-dsh] plugin loaded')
+  ctx.logger?.info?.('[dsh-astro] plugin loaded')
 }
